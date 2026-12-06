@@ -48,6 +48,9 @@ It's fine to use an LLM or other AI tool to help write code, tests, or docs. If 
 
 2. Check that it matches the project's style and passes `rake` (tests, Reek and RuboCop).
 
+3. Point your tool at [AGENTS.md](AGENTS.md). It describes the layout, commands,
+   supported Rubies, security expectations, and when to file an issue before starting.
+
 If you built a proof of concept with an AI tool just to explore an idea, please open an
 issue to discuss it first instead of sending it as a pull request.
 
