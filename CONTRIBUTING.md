@@ -37,6 +37,20 @@ Each commit should do one thing and one thing only. For example, all whitespace 
 11. After your code is reviewed, [hide the sausage making]. We follow the "one commit per pull request" [principle](http://ndlib.github.io/practices/one-commit-per-pull-request/) since this allows for a clean git history, easy handling of features and convenient rollbacks when things go wrong. Or in one sentence: You can have as many commits as you want in your pull request, but after the final review and before the merge you need to squash all of those in one single commit.
 For a more in-depth look at interactive rebasing, be sure to check [how to rewrite history] as well.
 
+Using AI Tools
+--------------
+
+It's fine to use an LLM or other AI tool to help write code, tests, or docs. If you do:
+
+1. Review the result yourself before you submit it. If you did not write it by hand, you
+   are responsible for confirming it is high quality and as bug free as you can tell, the
+   same way you would review code from a precocious intern.
+
+2. Check that it matches the project's style and passes `rake` (tests, Reek and RuboCop).
+
+If you built a proof of concept with an AI tool just to explore an idea, please open an
+issue to discuss it first instead of sending it as a pull request.
+
 Improving the Documentation
 ---------------------------
 
