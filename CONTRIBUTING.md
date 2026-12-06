@@ -16,7 +16,7 @@ If you want to squash a bug or add a new feature, please:
 
 2. Create a feature branch (`git checkout -b my-new-feature`).
 
-3. Make your changes. Include tests for your changes, otherwise I may accidentally break them in the future.
+3. Make your changes. Include tests for your changes so future changes don't accidentally break them.
 
 4. Run the tests with the `rake` command. Make sure that they are still passing.
 
@@ -25,7 +25,7 @@ If you want to squash a bug or add a new feature, please:
 6. [Stage partial-file changesets] \(`git add -p`).
 
 7. Commit your changes (`git commit`).
-Make exactly as many commits as you need.
+Make as many commits as you need while you work (they will be squashed before the merge, see step 11).
 Each commit should do one thing and one thing only. For example, all whitespace fixes should be relegated to a single commit.
 
 8. Write [descriptive commit messages].
@@ -40,7 +40,7 @@ For a more in-depth look at interactive rebasing, be sure to check [how to rewri
 Improving the Documentation
 ---------------------------
 
-You are welcome to clarify how something works or simply fix a typo. Please include `[ci skip]` on a new line in each of your commit messages. This will signal [Travis] that running the test suite is not necessary for these changes.
+You are welcome to clarify how something works or simply fix a typo. Please include `[skip ci]` on a new line in each of your commit messages. This will signal GitHub Actions that running the test suite is not necessary for these changes.
 
 Reporting a Bug
 ---------------
@@ -56,8 +56,8 @@ If you are experiencing unexpected behavior and, after having read the documenta
   ```
   |            | Version |
   |------------|---------|
-  | Ruby       | 2.1.2   |
-  | RubyCritic | 1.0.0   |
+  | Ruby       | 3.4.1   |
+  | RubyCritic | 5.0.0   |
   ```
 
   The more information you provide, the easier it will be to track down the issue and fix it.
@@ -68,7 +68,6 @@ If you are experiencing unexpected behavior and, after having read the documenta
 [Create a pull request]: https://help.github.com/articles/creating-a-pull-request
 [hide the sausage making]: http://sethrobertson.github.io/GitBestPractices/#sausage
 [how to rewrite history]: http://git-scm.com/book/en/Git-Tools-Rewriting-History#Changing-Multiple-Commit-Messages
-[Travis]: https://travis-ci.org
 [issues tracker]: https://github.com/whitesmith/rubycritic/issues
 [Create a new issue]: https://github.com/whitesmith/rubycritic/issues/new
 [How to Report Bugs Effectively]: http://www.chiark.greenend.org.uk/~sgtatham/bugs.html
@@ -87,7 +86,7 @@ Here are a few examples:
 * Mark it up in [Markdown syntax](http://daringfireball.net/projects/markdown/syntax).
 * Add your entry in the `main (unreleased)` section.
 * The entry line should start with `* ` (an asterisk and a space).
-* Start with the change type BUGFIX / CHANGE / FEATURE.
+* Start with the change type BUGFIX / CHANGE / CHORE / FEATURE.
 * Describe the brief of the change.
 * At the end of the entry, add an implicit link to your GitHub user page as `([@username][])`.
 * If this is your first contribution to RubyCritic project, add a link definition for the implicit link to the bottom of the changelog as `[@username]: https://github.com/username`.
