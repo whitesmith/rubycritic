@@ -142,8 +142,9 @@ contents. A pull request must not introduce a new security issue or attack
 vector, and security is part of every review. In particular:
 
 * Everything rendered into the HTML report (source lines, paths, smell
-  messages, method names) goes through `CGI.escapeHTML` or the existing
-  template escaping. Never interpolate raw strings into HTML or JavaScript.
+   messages, method names) must be wrapped in `CGI.escapeHTML`.
+   The templates use plain `ERB.new`, which does not auto-escape `<%= %>`.
+   Never interpolate raw strings into HTML or JavaScript.
 * Shell-outs to `git`, `hg`, and `p4` must escape every argument with
   `Shellwords` (`String#shellescape`). Never interpolate an unescaped path,
   branch name, or user option into a command string, and fix any existing
