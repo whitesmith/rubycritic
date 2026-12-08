@@ -69,7 +69,7 @@ Supported Rubies
   a documented reason; read the comment before touching that block.
 * Ruby 3.3 and newer parse with Prism, older rubies use `parser`. See
   `lib/rubycritic/analysers/helpers/parser.rb`.
-* Expect `Gemfile.lock` platform churn when switching between MRI and JRuby.
+* Your local `Gemfile.lock` will churn between MRI and JRuby. If bundling fails after switching, delete it and run `bundle install` again.
 
 Before you start a large change
 -------------------------------
