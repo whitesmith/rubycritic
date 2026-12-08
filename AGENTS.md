@@ -67,7 +67,7 @@ Supported Rubies
   `RUBY_ENGINE` or `RUBY_PLATFORM` to a string.
 * Gem load order matters on JRuby. `test/test_helper.rb` loads Reek eagerly for
   a documented reason; read the comment before touching that block.
-* Ruby 3.4 and newer parse with Prism, older rubies use `parser`. See
+* Ruby 3.3 and newer parse with Prism, older rubies use `parser`. See
   `lib/rubycritic/analysers/helpers/parser.rb`.
 * Expect `Gemfile.lock` platform churn when switching between MRI and JRuby.
 
