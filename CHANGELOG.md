@@ -16,6 +16,7 @@
 * [FEATURE] `--maximum-decrease` / `maximum_decrease` now accepts float values (e.g. `0.5`), mirroring how `minimum_score` is handled (by [@siklodi-mariusz][])
 * [CHORE] Fix `Style/DirectiveScope` Rubocop offenses introduced by a new Rubocop release (by [@etagwerker][])
 * [CHANGE] Rename the `threshold_score` YAML key to `maximum_decrease` to match the `--maximum-decrease` CLI flag. The old `threshold_score` key still works but emits a deprecation warning; when both are present, `maximum_decrease` wins (by [@siklodi-mariusz][])
+* [CHORE] Update CONTRIBUTING.md (GitHub Actions, CHORE change type, current versions), add a section on using AI tools, and add AGENTS.md with guidance for AI coding agents (by [@etagwerker][])
 
 # v5.0.0 / 2026-01-26 [(commits)](https://github.com/whitesmith/rubycritic/compare/v4.12.0...v5.0.0)
 
