@@ -4,6 +4,7 @@ Contributing
 RubyCritic is open source and contributions from the community are encouraged! No contribution is too small. Please consider:
 
 * [Writing some Code](#writing-some-code)
+* [Using AI Tools](#using-ai-tools)
 * [Improving the Documentation](#improving-the-documentation)
 * [Reporting a Bug](#reporting-a-bug)
 
