@@ -181,7 +181,7 @@ Before you commit
 -----------------
 
 1. Run `git status` and read the full diff. Remove anything you did not mean
-   to change: `Gemfile.lock`, `tmp/`, generated reports, editor files,
+   to change: `tmp/`, generated reports, editor files,
    unrelated formatting.
 2. `bundle exec rake` passes locally, and `bundle exec mdl .` passes if you
    touched Markdown.
