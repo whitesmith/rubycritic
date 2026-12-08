@@ -88,7 +88,7 @@ Writing code
 
 * RuboCop with `NewCops: enable` and a 120 column limit. Reek runs on `lib/`
   with the exclusions in `.reek.yml`. Both must be clean.
-* Every file starts with `# frozen_string_literal: true`.
+* Every `.rb` file starts with `# frozen_string_literal: true`.
 * Plain Ruby accessors and value objects. `virtus` was removed on purpose; do
   not add it or a similar dependency back.
 * Adding a runtime dependency needs discussion in an issue first. Shrinking the
