@@ -5,6 +5,7 @@
 * [CHORE] ...
 * [FEATURE] ...
 
+* [BUGFIX] Raise `RubyCritic::Error` in compare mode when `git checkout` of a branch fails, instead of analysing the current branch twice and reporting a comparison that never happened (by [@vjuux][])
 * [BUGFIX] Raise `RubyCritic::Error` instead of calling `abort` in compare mode, so `RakeTask` respects `fail_on_error` for these failures and library callers can rescue them (by [@wtn][])
 * [CHANGE] Loosen MarkdownLint dependency (by [@faisal][])
 * [CHORE] Bump Mocha, Rake, and Reek dependencies (by [@faisal][])
@@ -519,3 +520,4 @@
 [@siklodi-mariusz]: https://github.com/siklodi-mariusz
 [@pnomolos]: https://github.com/pnomolos
 [@wtn]: https://github.com/wtn
+[@vjuux]: https://github.com/vjuux

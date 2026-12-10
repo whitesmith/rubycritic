@@ -81,7 +81,8 @@ module RubyCritic
         dirty = !uncommitted_changes.empty?
         raise Error, "Uncommitted changes are present: #{uncommitted_changes}" if dirty
 
-        git("checkout #{branch}")
+        git("checkout #{branch.shellescape}")
+        raise Error, "Could not check out branch #{branch}" unless $CHILD_STATUS.success?
       end
 
       def self.uncommitted_changes
