@@ -8,7 +8,18 @@ describe RubyCritic::SourceControlSystem::Git do
     it 'should not raise NoMethodError' do
       RubyCritic::SourceControlSystem::Git.stubs(:uncommitted_changes).returns('')
       RubyCritic::SourceControlSystem::Git.expects(:git)
+      system('exit 0') # the stubbed checkout succeeds
       RubyCritic::SourceControlSystem::Git.switch_branch('_branch_')
+    end
+
+    it 'raises a RubyCritic::Error when the checkout fails' do
+      git = RubyCritic::SourceControlSystem::Git
+      git.stubs(:uncommitted_changes).returns('')
+      git.expects(:git).with('checkout _branch_')
+      system('exit 1') # the stubbed checkout fails
+
+      error = assert_raises(RubyCritic::Error) { git.switch_branch('_branch_') }
+      _(error.message).must_include '_branch_'
     end
 
     it 'raises a RubyCritic::Error without checking out when there are uncommitted changes' do
