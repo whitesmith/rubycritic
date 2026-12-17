@@ -5,6 +5,7 @@
 * [CHORE] ...
 * [FEATURE] ...
 
+* [CHANGE] Drop support for Ruby 3.2 (by [@faisal][])
 * [BUGFIX] Raise `RubyCritic::Error` instead of calling `abort` in compare mode, so `RakeTask` respects `fail_on_error` for these failures and library callers can rescue them (by [@wtn][])
 * [CHANGE] Loosen MarkdownLint dependency (by [@faisal][])
 * [CHORE] Bump Mocha, Rake, and Reek dependencies (by [@faisal][])
