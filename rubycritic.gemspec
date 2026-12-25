@@ -56,7 +56,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'minitest', '~> 6.1.0'
   spec.add_development_dependency 'minitest-around', '~> 0.6.0'
   spec.add_development_dependency 'minitest-mock'
-  spec.add_development_dependency 'mocha', '~> 3.1.0'
+  spec.add_development_dependency 'mocha', '~> 4.0.0'
   spec.add_development_dependency 'ostruct'
   spec.add_development_dependency 'rake', '~> 13.4.2', '>= 11.0.0'
   # rdoc 8 depends on rbs, whose C extension can't build on JRuby
