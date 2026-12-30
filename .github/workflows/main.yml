@@ -32,6 +32,7 @@ jobs:
           - '3.3'
           - '3.4'
           - '4.0'
+          - '4.1'
           - 'jruby-10.0'
           - 'jruby-10.1'
         experimental: [false]
@@ -63,6 +64,7 @@ jobs:
           - '3.3'
           - '3.4'
           - '4.0'
+          - '4.1'
           - 'jruby-10.0'
           - 'jruby-10.1'
         experimental: [false]
@@ -94,6 +96,7 @@ jobs:
           - '3.3'
           - '3.4'
           - '4.0'
+          - '4.1'
           - 'jruby-10.0'
           - 'jruby-10.1'
         experimental: [false]
@@ -125,6 +128,7 @@ jobs:
           - '3.3'
           - '3.4'
           - '4.0'
+          - '4.1'
           - 'jruby-10.0'
           - 'jruby-10.1'
         experimental: [false]
@@ -153,7 +157,7 @@ jobs:
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '4.0'
+          ruby-version: '4.1'
           bundler-cache: true
           cache-version: 1
         continue-on-error: ${{ matrix.experimental }}
