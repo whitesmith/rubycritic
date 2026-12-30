@@ -251,6 +251,7 @@ RubyCritic is supporting Ruby versions:
 | 3.3 | latest |
 | 3.4 | latest |
 | 4.0 | latest |
+| 4.1 | latest |
 
 RubyCritic also runs on JRuby and is tested against it in CI:
 
