@@ -82,6 +82,7 @@ module RubyCritic
         raise Error, "Uncommitted changes are present: #{uncommitted_changes}" if dirty
 
         git("checkout #{branch}")
+        raise Error, "Could not check out '#{branch}' to compare branches." unless $CHILD_STATUS.success?
       end
 
       def self.uncommitted_changes
