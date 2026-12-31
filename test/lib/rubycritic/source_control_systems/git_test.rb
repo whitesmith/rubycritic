@@ -7,8 +7,23 @@ describe RubyCritic::SourceControlSystem::Git do
   describe '.switch_branch' do
     it 'should not raise NoMethodError' do
       RubyCritic::SourceControlSystem::Git.stubs(:uncommitted_changes).returns('')
-      RubyCritic::SourceControlSystem::Git.expects(:git)
+      RubyCritic::SourceControlSystem::Git.expects(:git).with do |command|
+        system('exit 0') # stands in for a successful checkout
+        command == 'checkout _branch_'
+      end
       RubyCritic::SourceControlSystem::Git.switch_branch('_branch_')
+    end
+
+    it 'raises a RubyCritic::Error when the branch cannot be checked out' do
+      git = RubyCritic::SourceControlSystem::Git
+      git.stubs(:uncommitted_changes).returns('')
+
+      error = nil
+
+      capture_subprocess_io do
+        error = assert_raises(RubyCritic::Error) { git.switch_branch('no-such-branch') }
+      end
+      _(error.message).must_include 'no-such-branch'
     end
 
     it 'raises a RubyCritic::Error without checking out when there are uncommitted changes' do
